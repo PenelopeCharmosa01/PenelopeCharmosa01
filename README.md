@@ -48,16 +48,6 @@ Sou uma desenvolvedora **Full-Stack** apaixonada por tecnologia, com foco em **J
 ![Docker](https://img.shields.io/badge/Docker-FF1493?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-FF69B4?style=for-the-badge&logo=git&logoColor=white)
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=PenelopeCharmosa01&show_icons=true&theme=radical&title_color=ff69b4&icon_color=ff69b4&text_color=ffffff&bg_color=0d1117&hide_border=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PenelopeCharmosa01&layout=compact&theme=radical&title_color=ff69b4&text_color=ffffff&bg_color=0d1117&hide_border=true" />
-
-</div>
 
 ---
 
@@ -82,18 +72,6 @@ Sou uma desenvolvedora **Full-Stack** apaixonada por tecnologia, com foco em **J
 - [ ] Aprender **Microsserviços** com **Spring Cloud**
 - [ ] Explorar **React Native** para mobile
 - [ ] Contribuir com projetos **Open Source**
-
----
-
-## 📫 Vamos Conectar?
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![Gmail](https://img.shields.io/badge/Gmail-FF1493?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seuemail@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-FF69B4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PenelopeCharmosa01)
-
-</div>
 
 ---
 
